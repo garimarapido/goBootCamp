@@ -1,0 +1,29 @@
+
+        {
+            "id": "PT001",
+            "name": "Tshirt",
+            "price": 100,
+            "quantity": 10,
+            "description": "This is a product description",
+            "image": "https://via.placeholder.com/150",
+            "category": "tshirt",
+            "createdAt": 20210102,
+            "updatedAt": 20210101,
+            "size": "M",
+            "color": "Red",
+            "brand": "Nike",
+            "material": "Cotton",
+            "style": "Casual",
+            "fit": "Regular",
+            "occasion": "Casual",
+            "season": "Summer",
+            "gender": "Men",
+            "rating": 4.5,
+            "reviews": 100,
+            "stock": 100,
+            "isActive": true,
+            "isBestSeller": true,
+            "isNew": true
+        }
+    
+

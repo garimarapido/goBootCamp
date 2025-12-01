@@ -1,0 +1,35 @@
+
+   
+        {
+            "id": "1453432",
+            "name": "Garima Yadav",
+            "email": "garima@rapido.bike",
+            "password": "password",
+            "addresses":
+            [
+                {
+           "address1" : "614,HSR layout, Bangalore",
+           "city": "Bangalore",
+           "state": "Karnataka",
+           "country": "India",
+           "zip": "560068"
+                },
+              
+             {
+                "address2" : "616,HSR layout, Bangalore",
+                 "city": "Bangalore",
+                 "state": "Karnataka",
+                 "country": "India",
+                 "zip": "560068"
+             }
+                
+            ],
+            "phone": "9515239280",
+            "role": "admin",
+            "createdAt": 20210102,
+            "updatedAt": 20210101
+        }
+    
+
+
+ 

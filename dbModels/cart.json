@@ -1,0 +1,19 @@
+
+        {
+            "id": "CT001",
+            "userId": "5324432",
+            "productId": 1,
+            "quantity": 1,
+            "totalPrice": 100,
+            "createdAt": 20210102,
+            "updatedAt": 20210101,
+            "address": "614,HSR layout, Bangalore",
+            "phone": "9515239280",
+            "name": "Garima Yadav",
+            "email": "garima@rapido.bike",
+            "paymentMethod": "cash",
+            "paymentStatus": "pending",
+            "paymentId": "1234567890",
+            "paymentAmount": 100
+    
+}
